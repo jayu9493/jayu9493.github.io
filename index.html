@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jayverse — Jay Patel | Preview &amp; Gateway to jayverse.in</title>
+  <meta name="description" content="Explore a quick preview of Jayverse (jayverse.in) — Jay Patel's home for PowerMap EHV GIS, live Gujarat power grid SCADA telemetry, electrical engineering notes, self-hosted tools, and strength training logs.">
+  <meta name="theme-color" content="#0b0d13">
+  <link rel="canonical" href="https://jayverse.in/">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jayverse — Jay Patel">
+  <meta property="og:description" content="Power systems, strength training, and self-hosted software. Step into jayverse.in for live Gujarat grid telemetry, PowerMap GIS, and engineering notes.">
+  <meta property="og:url" content="https://jayverse.in/">
+
+  <!-- Typography matching jayverse.in -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Subtle animated circuit traces echoing jayverse.in -->
+  <div class="circuit-bg" aria-hidden="true">
+    <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+      <path class="trace-line" d="M-20,110 H240 L290,160 H520 L560,120 H890 L930,160 H1460"/>
+      <path class="trace-line" d="M120,-10 V140 L170,190 V390 L220,440 H460"/>
+      <path class="trace-line" d="M1180,-10 V180 L1130,230 V420 L1080,470 H880"/>
+      <path class="trace-line" d="M-20,640 H310 L360,590 H620 L670,640 H1460"/>
+
+      <path class="trace-pulse trace-pulse--emerald" d="M-20,110 H240 L290,160 H520 L560,120 H890 L930,160 H1460"/>
+      <path class="trace-pulse trace-pulse--sky" d="M1180,-10 V180 L1130,230 V420 L1080,470 H880"/>
+      <path class="trace-pulse trace-pulse--slow" d="M-20,640 H310 L360,590 H620 L670,640 H1460"/>
+
+      <circle class="trace-node" cx="290" cy="160" r="3.5"/>
+      <circle class="trace-node" cx="560" cy="120" r="3.5"/>
+      <circle class="trace-node" cx="930" cy="160" r="3.5"/>
+      <circle class="trace-node" cx="1130" cy="230" r="3.5"/>
+      <circle class="trace-node" cx="360" cy="590" r="3.5"/>
+      <circle class="trace-node" cx="670" cy="640" r="3.5"/>
+    </svg>
+  </div>
+
+  <!-- Sticky Glass Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" id="nav-brand" href="https://jayverse.in/">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>jayverse<span class="brand-tld">.in</span></span>
+      </a>
+
+      <nav class="site-nav" aria-label="Jayverse sections">
+        <a class="nav-link" id="nav-powermap" href="https://jayverse.in/powermap">PowerMap</a>
+        <a class="nav-link" id="nav-electrical" href="https://jayverse.in/electrical">Electrical</a>
+        <a class="nav-link" id="nav-arsenal" href="https://jayverse.in/arsenal">Arsenal</a>
+        <a class="nav-link" id="nav-about" href="https://jayverse.in/about">About</a>
+        <a class="nav-link" id="nav-gym" href="https://gympr.jayverse.in">Gym PR ↗</a>
+        <a class="nav-cta" id="nav-enter" href="https://jayverse.in/">Enter Site →</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <p class="hero-eyebrow">Jay Patel · Electrical Engineer</p>
+        <h1 class="hero-title" id="hero-heading">Power systems, strength training, and self-hosted software.</h1>
+        <p class="hero-lead">
+          You landed on Jay&rsquo;s GitHub portal — the full interactive experience lives at
+          <strong>jayverse.in</strong>. Take a quick glimpse below, then jump straight into live
+          Gujarat grid telemetry, the Anjar Circle EHV PowerMap, engineering deep dives, and barbell PR tracking.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" id="hero-enter-cta" href="https://jayverse.in/">
+            Enter jayverse.in <span class="btn-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="btn btn-emerald" id="hero-powermap-cta" href="https://jayverse.in/powermap">
+            Open PowerMap GIS
+          </a>
+          <a class="btn btn-ghost" id="hero-peek-cta" href="#glimpse">
+            See what&rsquo;s inside ↓
+          </a>
+        </div>
+
+        <div class="redirect-bar" id="redirect-bar" role="status" aria-live="polite">
+          <div class="redirect-bar-top">
+            <span class="redirect-status" id="redirect-status">Opening <strong>jayverse.in</strong> in <strong>12s</strong></span>
+            <button type="button" class="redirect-toggle" id="redirect-toggle">Stay &amp; preview</button>
+          </div>
+          <div class="redirect-track" aria-hidden="true">
+            <div class="redirect-fill" id="redirect-fill"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Pillars -->
+    <section class="section reveal" id="glimpse" aria-labelledby="pillars-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Inside jayverse.in</p>
+            <h2 class="section-title" id="pillars-heading">Three pillars worth exploring</h2>
+          </div>
+          <a class="section-link" id="pillars-all-link" href="https://jayverse.in/">Open full homepage →</a>
+        </div>
+
+        <div class="pillars-grid">
+          <a class="pillar-card pillar-card--emerald" id="card-powermap" href="https://jayverse.in/powermap">
+            <div class="pillar-meta">
+              <span>01 / GIS Platform</span>
+              <span>≥ 66 kV</span>
+            </div>
+            <h3 class="pillar-title">PowerMap — Anjar Circle</h3>
+            <p class="pillar-desc">Interactive EHV grid map with substation nodes, transmission line corridors, and KMZ import.</p>
+            <span class="pillar-cta">Launch PowerMap <span aria-hidden="true">→</span></span>
+          </a>
+
+          <a class="pillar-card pillar-card--sky" id="card-electrical" href="https://jayverse.in/electrical">
+            <div class="pillar-meta">
+              <span>02 / Archives</span>
+              <span>Notes</span>
+            </div>
+            <h3 class="pillar-title">The Electrical Vault</h3>
+            <p class="pillar-desc">Distributed line modeling, ABCD constants, distance relaying, and ETAP/PSIM load flow notes.</p>
+            <span class="pillar-cta">Browse notes <span aria-hidden="true">→</span></span>
+          </a>
+
+          <a class="pillar-card pillar-card--amber" id="card-arsenal" href="https://jayverse.in/arsenal">
+            <div class="pillar-meta">
+              <span>03 / Stack</span>
+              <span>Self-Hosted</span>
+            </div>
+            <h3 class="pillar-title">The Arsenal</h3>
+            <p class="pillar-desc">Engineering tools, Ubuntu 24.04 VPS server architecture, Obsidian second brain, and gym gear.</p>
+            <span class="pillar-cta">Inspect the stack <span aria-hidden="true">→</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Glimpse Showcase -->
+    <section class="section reveal" id="interactive-preview" aria-labelledby="preview-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Interactive Glimpse</p>
+            <h2 class="section-title" id="preview-heading">A quick peek before you jump in</h2>
+          </div>
+        </div>
+
+        <div class="preview-shell">
+          <div class="preview-chrome">
+            <div class="tab-list" role="tablist" aria-label="Jayverse feature previews">
+              <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" id="tab-scada" data-tab-target="scada">
+                <span class="tab-dot tab-dot--emerald" aria-hidden="true"></span>
+                Grid Telemetry
+              </button>
+              <button type="button" class="tab-btn" role="tab" aria-selected="false" id="tab-powermap" data-tab-target="powermap">
+                <span class="tab-dot tab-dot--sky" aria-hidden="true"></span>
+                PowerMap GIS
+              </button>
+              <button type="button" class="tab-btn" role="tab" aria-selected="false" id="tab-opengym" data-tab-target="opengym">
+                <span class="tab-dot tab-dot--amber" aria-hidden="true"></span>
+                OpenGym PRs
+              </button>
+            </div>
+            <span class="preview-note">Preview · Live data on jayverse.in</span>
+          </div>
+
+          <!-- Panel 1: SCADA Grid Telemetry Preview -->
+          <div class="preview-panel is-active" id="panel-scada" data-tab-panel="scada" role="tabpanel" aria-labelledby="tab-scada">
+            <div class="panel-header">
+              <div>
+                <h3 class="panel-title">Gujarat Power Grid Telemetry</h3>
+                <p class="panel-sub">Real-time SLDC Gujarat demand, IEGC grid frequency, and IEX Day-Ahead Market spot price stream directly on jayverse.in.</p>
+              </div>
+              <span class="panel-badge panel-badge--emerald">Live on jayverse.in</span>
+            </div>
+
+            <div class="telemetry-stats">
+              <div class="stat-tile">
+                <p class="stat-label">Catered Demand</p>
+                <p class="stat-value">Live MW Feed</p>
+                <p class="stat-sub">Daily peak &amp; minimum tracking</p>
+              </div>
+              <div class="stat-tile">
+                <p class="stat-label">Grid Frequency</p>
+                <p class="stat-value">50.000 Hz Target</p>
+                <p class="stat-sub">49.90 – 50.05 Hz IEGC band</p>
+              </div>
+              <div class="stat-tile">
+                <p class="stat-label">Day-Ahead Market</p>
+                <p class="stat-value">IEX Spot (₹/unit)</p>
+                <p class="stat-sub">Clearing price updated live</p>
+              </div>
+            </div>
+
+            <div class="chart-box">
+              <div class="chart-toolbar">
+                <span class="chart-caption" id="scada-caption">Illustrative 50.000 Hz nominal IEGC curve</span>
+                <div class="mini-toggle" role="group" aria-label="Waveform mode">
+                  <button type="button" class="is-active" id="scada-btn-freq" data-scada-mode="frequency">Frequency (Hz)</button>
+                  <button type="button" id="scada-btn-demand" data-scada-mode="demand">Demand (MW)</button>
+                </div>
+              </div>
+              <svg class="scada-svg" viewBox="0 0 760 170" preserveAspectRatio="none" aria-label="Illustrative SCADA trendline preview">
+                <defs>
+                  <linearGradient id="scadaGradEmerald" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#10b981" stop-opacity="0.28"/>
+                    <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+                  </linearGradient>
+                  <linearGradient id="scadaGradSky" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.26"/>
+                    <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+                <line x1="0" y1="42" x2="760" y2="42" stroke="rgba(255,255,255,0.06)" stroke-dasharray="4 6"/>
+                <line x1="0" y1="84" x2="760" y2="84" stroke="rgba(52,211,153,0.22)" stroke-dasharray="4 4"/>
+                <line x1="0" y1="126" x2="760" y2="126" stroke="rgba(255,255,255,0.06)" stroke-dasharray="4 6"/>
+                <path id="scada-area" fill="url(#scadaGradEmerald)" d="M0,88 C42,76 74,102 118,86 C162,70 198,64 242,84 C286,104 328,96 372,72 C416,48 458,92 504,80 C550,68 594,88 640,78 C686,68 722,94 760,84 L760,164 L0,164 Z"/>
+                <path id="scada-curve" fill="none" stroke="#34d399" stroke-width="2.4" d="M0,88 C42,76 74,102 118,86 C162,70 198,64 242,84 C286,104 328,96 372,72 C416,48 458,92 504,80 C550,68 594,88 640,78 C686,68 722,94 760,84"/>
+                <text id="scada-ref-label" x="10" y="77" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="10">50.000 Hz nominal</text>
+              </svg>
+            </div>
+
+            <div class="panel-footer">
+              <span class="panel-footer-hint">Illustrative preview only — real SLDC readings refresh automatically every 30s on jayverse.in.</span>
+              <a class="panel-cta" id="scada-open-link" href="https://jayverse.in/">Open live telemetry →</a>
+            </div>
+          </div>
+
+          <!-- Panel 2: PowerMap GIS Schematic Preview -->
+          <div class="preview-panel" id="panel-powermap" data-tab-panel="powermap" role="tabpanel" aria-labelledby="tab-powermap" hidden>
+            <div class="panel-header">
+              <div>
+                <h3 class="panel-title">PowerMap — Anjar Circle GIS</h3>
+                <p class="panel-sub">Hover or tap any schematic node to preview the transmission layers available on the full interactive map.</p>
+              </div>
+              <span class="panel-badge panel-badge--sky">Interactive EHV Map</span>
+            </div>
+
+            <div class="map-layout">
+              <div class="map-canvas">
+                <svg class="map-svg" viewBox="0 0 460 230" aria-label="Conceptual Anjar Circle transmission corridor diagram">
+                  <path class="corridor-line" d="M84,74 L242,108 L368,148"/>
+                  <path class="corridor-line" d="M242,108 L156,184"/>
+                  <path class="corridor-line corridor-line--kv" d="M84,74 L156,184"/>
+                  <path class="corridor-line corridor-line--kv" d="M156,184 L368,148"/>
+
+                  <g class="map-node is-selected" role="button" tabindex="0" aria-label="Inspect Anjar EHV Hub node" data-node-id="anjar">
+                    <circle class="halo" cx="242" cy="108" r="14"/>
+                    <circle class="core" cx="242" cy="108" r="5.5"/>
+                    <text x="256" y="102">ANJAR HUB</text>
+                  </g>
+                  <g class="map-node map-node--sky" role="button" tabindex="0" aria-label="Inspect Bhuj Grid Tie node" data-node-id="bhuj">
+                    <circle class="halo" cx="84" cy="74" r="12"/>
+                    <circle class="core" cx="84" cy="74" r="5"/>
+                    <text x="56" y="54">BHUJ TIE</text>
+                  </g>
+                  <g class="map-node" role="button" tabindex="0" aria-label="Inspect Mundra Coastal Link node" data-node-id="mundra">
+                    <circle class="halo" cx="156" cy="184" r="12"/>
+                    <circle class="core" cx="156" cy="184" r="5"/>
+                    <text x="114" y="210">MUNDRA LINK</text>
+                  </g>
+                  <g class="map-node map-node--sky" role="button" tabindex="0" aria-label="Inspect Gandhidham Feeder node" data-node-id="gandhidham">
+                    <circle class="halo" cx="368" cy="148" r="12"/>
+                    <circle class="core" cx="368" cy="148" r="5"/>
+                    <text x="328" y="174">GANDHIDHAM</text>
+                  </g>
+                </svg>
+              </div>
+
+              <div class="map-inspector" aria-live="polite">
+                <div>
+                  <p class="inspector-kicker" id="inspector-kicker">Substation Node · Preview</p>
+                  <h4 class="inspector-title" id="inspector-title">Anjar EHV Hub</h4>
+                  <p class="inspector-body" id="inspector-body">Central circle node linking incoming high-voltage corridors across the Kutch transmission network on PowerMap.</p>
+                </div>
+                <ul class="inspector-specs">
+                  <li>Voltage Class <span id="inspector-voltage">220 kV / 66 kV</span></li>
+                  <li>GIS Layer <span id="inspector-layer">Primary Node</span></li>
+                  <li>Map Capability <span id="inspector-feature">Interactive GIS Pin</span></li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="panel-footer">
+              <span class="panel-footer-hint">Conceptual schematic — explore real substation nodes, corridors &amp; KMZ import on PowerMap.</span>
+              <a class="panel-cta panel-cta--sky" id="powermap-open-link" href="https://jayverse.in/powermap">Explore full PowerMap →</a>
+            </div>
+          </div>
+
+          <!-- Panel 3: OpenGym PR Tracker Preview -->
+          <div class="preview-panel" id="panel-opengym" data-tab-panel="opengym" role="tabpanel" aria-labelledby="tab-opengym" hidden>
+            <div class="panel-header">
+              <div>
+                <h3 class="panel-title">Self-Hosted OpenGym PR Ticker</h3>
+                <p class="panel-sub">Consistent strength tracking powered by Jay&rsquo;s self-hosted setup at gympr.jayverse.in and synced to the main site.</p>
+              </div>
+              <span class="panel-badge panel-badge--amber">gympr.jayverse.in</span>
+            </div>
+
+            <div class="lifts-grid">
+              <div class="lift-card">
+                <p class="lift-group">Posterior Chain</p>
+                <p class="lift-name">Barbell Deadlift</p>
+                <div class="lift-bar-track"><div class="lift-bar-fill" style="width: 70%;"></div></div>
+                <div class="lift-foot"><span>Progress tracked</span><span>Goal: 100 kg</span></div>
+              </div>
+              <div class="lift-card">
+                <p class="lift-group">Chest &amp; Triceps</p>
+                <p class="lift-name">Barbell Bench Press</p>
+                <div class="lift-bar-track"><div class="lift-bar-fill" style="width: 81%;"></div></div>
+                <div class="lift-foot"><span>Progress tracked</span><span>Goal: 80 kg</span></div>
+              </div>
+              <div class="lift-card">
+                <p class="lift-group">Quad Hypertrophy</p>
+                <p class="lift-name">Sled 45° Leg Press</p>
+                <div class="lift-bar-track"><div class="lift-bar-fill" style="width: 70%;"></div></div>
+                <div class="lift-foot"><span>Progress tracked</span><span>Goal: 100 kg</span></div>
+              </div>
+              <div class="lift-card">
+                <p class="lift-group">Back &amp; Pull</p>
+                <p class="lift-name">Cable Lat Pulldown</p>
+                <div class="lift-bar-track"><div class="lift-bar-fill" style="width: 80%;"></div></div>
+                <div class="lift-foot"><span>Progress tracked</span><span>Goal: 75 kg</span></div>
+              </div>
+              <div class="lift-card">
+                <p class="lift-group">Horizontal Pull</p>
+                <p class="lift-name">Cable Seated Row</p>
+                <div class="lift-bar-track"><div class="lift-bar-fill" style="width: 79%;"></div></div>
+                <div class="lift-foot"><span>Progress tracked</span><span>Goal: 70 kg</span></div>
+              </div>
+              <div class="lift-card">
+                <p class="lift-group">Chest Isolation</p>
+                <p class="lift-name">Pec Deck Fly</p>
+                <div class="lift-bar-track"><div class="lift-bar-fill" style="width: 83%;"></div></div>
+                <div class="lift-foot"><span>Progress tracked</span><span>Goal: 60 kg</span></div>
+              </div>
+            </div>
+
+            <div class="panel-footer">
+              <span class="panel-footer-hint">See latest logged sessions, reps, PR dates &amp; live progress bars on OpenGym.</span>
+              <a class="panel-cta panel-cta--amber" id="gym-open-link" href="https://gympr.jayverse.in">Open OpenGym ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Writing -->
+    <section class="section reveal" id="notes" aria-labelledby="notes-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Published on jayverse.in</p>
+            <h2 class="section-title" id="notes-heading">Featured engineering &amp; training notes</h2>
+          </div>
+          <a class="section-link" id="notes-all-link" href="https://jayverse.in/electrical">View all notes →</a>
+        </div>
+
+        <div class="articles-grid">
+          <a class="article-card" id="post-remotion" href="https://jayverse.in/posts/remotion-vs-motion-canvas-electrical-engineering">
+            <div class="article-meta">
+              <span class="article-tag">Electrical</span>
+              <span>·</span>
+              <span>Dec 6, 2026</span>
+            </div>
+            <h3 class="article-title">Remotion vs. Motion Canvas for an Electrical Engineering Website</h3>
+            <p class="article-excerpt">Why Remotion&rsquo;s React ecosystem, circuit templates, and SPICE/schematic libraries shine with live interactive circuit, waveform, and timeline demos.</p>
+            <span class="article-read">Read on jayverse.in →</span>
+          </a>
+
+          <a class="article-card" id="post-transmission" href="https://jayverse.in/posts/transmission-line-modeling">
+            <div class="article-meta">
+              <span class="article-tag">Electrical</span>
+              <span>·</span>
+              <span>Nov 20, 2026</span>
+            </div>
+            <h3 class="article-title">Understanding Transmission Line Parameters: ABCD Constants &amp; Ferranti Effect</h3>
+            <p class="article-excerpt">A deep dive into 220 kV/400 kV long transmission line calculations, reactive power compensation, and the Ferranti effect.</p>
+            <span class="article-read">Read on jayverse.in →</span>
+          </a>
+
+          <a class="article-card" id="post-protection" href="https://jayverse.in/posts/substation-protection-relays">
+            <div class="article-meta">
+              <span class="article-tag">Electrical</span>
+              <span>·</span>
+              <span>Nov 15, 2026</span>
+            </div>
+            <h3 class="article-title">Substation Protection Coordination: Distance Relays &amp; Differential Zones</h3>
+            <p class="article-excerpt">How numerical relays, mho characteristics, and zoned tripping ensure high-voltage grid stability.</p>
+            <span class="article-read">Read on jayverse.in →</span>
+          </a>
+
+          <a class="article-card article-card--strength" id="post-iron" href="https://jayverse.in/posts/engineering-the-iron">
+            <div class="article-meta">
+              <span class="article-tag">Strength</span>
+              <span>·</span>
+              <span>Nov 10, 2026</span>
+            </div>
+            <h3 class="article-title">Engineering The Iron: Feedback Loops, Volume Titration, and Progressive Overload</h3>
+            <p class="article-excerpt">Applying systems engineering mindset to barbell training, recovery feedback loops, and long-term strength progression.</p>
+            <span class="article-read">Read on jayverse.in →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing CTA Banner -->
+    <section class="container reveal" aria-labelledby="cta-heading">
+      <div class="cta-banner">
+        <div>
+          <h2 id="cta-heading">Ready for the live experience?</h2>
+          <p>Jump over to <strong>jayverse.in</strong> for live Gujarat grid SCADA readings, interactive PowerMap layers, technical essays, and the full self-hosted stack.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" id="footer-enter-cta" href="https://jayverse.in/">
+            Go to jayverse.in <span class="btn-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="btn btn-ghost" id="footer-about-cta" href="https://jayverse.in/about">
+            About Jay
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>GitHub Pages gateway for <a href="https://jayverse.in/">jayverse.in</a> &middot; © 2026 Jay Patel</p>
+      <div class="footer-links">
+        <a href="https://jayverse.in/powermap">PowerMap</a>
+        <a href="https://jayverse.in/electrical">Electrical Vault</a>
+        <a href="https://jayverse.in/arsenal">Arsenal</a>
+        <a href="https://gympr.jayverse.in">OpenGym ↗</a>
+        <a href="Ideation.html">Archive: Ideation Canvas</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
